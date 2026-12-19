@@ -1,0 +1,603 @@
+.app {
+
+  min-height: 100vh;
+
+}
+
+
+/* NAVBAR */
+
+.navbar {
+
+  height: 75px;
+
+  background: #12372a;
+
+  color: white;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding: 0 8%;
+
+}
+
+
+.logo {
+
+  font-size: 25px;
+
+  font-family: 'Playfair Display', serif;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+}
+
+
+.nav-links {
+
+  display: flex;
+
+  gap: 25px;
+
+}
+
+
+.nav-links button {
+
+  background: none;
+
+  border: none;
+
+  color: white;
+
+  font-size: 16px;
+
+}
+
+
+/* HOME PAGE */
+
+.home {
+
+  min-height: 80vh;
+
+  background: linear-gradient(
+    135deg,
+    #12372a,
+    #1d513c
+  );
+
+  color: white;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  padding: 50px 20px;
+
+  position: relative;
+
+}
+
+
+.home-content {
+
+  max-width: 750px;
+
+}
+
+
+.small-heading {
+
+  color: #e4c477;
+
+  letter-spacing: 4px;
+
+  margin-bottom: 25px;
+
+}
+
+
+.home h1 {
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 65px;
+
+  line-height: 1.2;
+
+  margin-bottom: 20px;
+
+}
+
+
+.home h2 {
+
+  font-size: 25px;
+
+  margin-bottom: 25px;
+
+}
+
+
+.description {
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  color: #e8e8e8;
+
+}
+
+
+.song-count {
+
+  margin: 25px 0;
+
+  color: #e4c477;
+
+  font-size: 18px;
+
+}
+
+
+.explore-btn {
+
+  padding: 15px 30px;
+
+  border: none;
+
+  background: #d6ad60;
+
+  color: #12372a;
+
+  font-size: 17px;
+
+  font-weight: bold;
+
+  border-radius: 5px;
+
+  transition: 0.3s;
+
+}
+
+
+.explore-btn:hover {
+
+  background: white;
+
+  transform: translateY(-3px);
+
+}
+
+
+.christmas-decoration {
+
+  position: absolute;
+
+  bottom: 20px;
+
+  display: flex;
+
+  gap: 30px;
+
+  font-size: 25px;
+
+}
+
+
+/* SONG LIST */
+
+.song-page {
+
+  min-height: 80vh;
+
+  padding: 60px 8%;
+
+}
+
+
+.song-heading {
+
+  text-align: center;
+
+  margin-bottom: 35px;
+
+}
+
+
+.song-heading p:first-child {
+
+  color: #a83232;
+
+  letter-spacing: 3px;
+
+}
+
+
+.song-heading h1 {
+
+  font-family: 'Playfair Display', serif;
+
+  font-size: 40px;
+
+  margin: 15px 0;
+
+}
+
+
+.song-heading h2 {
+
+  margin-bottom: 15px;
+
+}
+
+
+.search-box {
+
+  display: block;
+
+  width: 100%;
+
+  max-width: 550px;
+
+  margin: 0 auto 40px;
+
+  padding: 15px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  outline: none;
+
+}
+
+
+.search-box:focus {
+
+  border-color: #a83232;
+
+}
+
+
+.song-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 25px;
+
+}
+
+
+.song-card {
+
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  border: 1px solid #eee;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+
+.song-card:hover {
+
+  transform: translateY(-5px);
+
+  border-color: #d6ad60;
+
+}
+
+
+.song-number {
+
+  color: #a83232;
+
+  font-weight: bold;
+
+  font-size: 18px;
+
+}
+
+
+.song-card h3 {
+
+  margin: 15px 0;
+
+  font-size: 20px;
+
+}
+
+
+.song-card p {
+
+  color: #777;
+
+  margin-bottom: 20px;
+
+}
+
+
+.song-card button {
+
+  background: #12372a;
+
+  color: white;
+
+  padding: 10px 18px;
+
+  border: none;
+
+  border-radius: 5px;
+
+}
+
+
+.no-results {
+
+  text-align: center;
+
+  font-size: 20px;
+
+  margin: 40px;
+
+}
+
+
+/* SONG DETAILS */
+
+.details-page {
+
+  min-height: 80vh;
+
+  padding: 40px 8%;
+
+}
+
+
+.back-btn {
+
+  padding: 10px 20px;
+
+  background: #12372a;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 5px;
+
+  margin-bottom: 25px;
+
+}
+
+
+.lyrics-card {
+
+  max-width: 850px;
+
+  margin: auto;
+
+  background: white;
+
+  padding: 45px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+
+  text-align: center;
+
+}
+
+
+.song-label {
+
+  color: #a83232;
+
+  letter-spacing: 3px;
+
+  margin-bottom: 20px;
+
+}
+
+
+.lyrics-card h1 {
+
+  font-size: 32px;
+
+  margin-bottom: 10px;
+
+}
+
+
+.lyrics-card h3 {
+
+  color: #777;
+
+  margin-bottom: 30px;
+
+}
+
+
+.lyrics-controls {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  margin-bottom: 35px;
+
+  flex-wrap: wrap;
+
+}
+
+
+.lyrics-controls button {
+
+  padding: 10px 18px;
+
+  border: 1px solid #ddd;
+
+  background: #fff9ef;
+
+  border-radius: 5px;
+
+}
+
+
+.lyrics {
+
+  white-space: pre-wrap;
+
+  line-height: 2.1;
+
+  color: #333;
+
+  padding: 20px;
+
+}
+
+
+.song-navigation {
+
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-top: 40px;
+
+  gap: 15px;
+
+}
+
+
+.song-navigation button {
+
+  background: #12372a;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 20px;
+
+  border-radius: 5px;
+
+}
+
+
+/* FOOTER */
+
+footer {
+
+  background: #12372a;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+
+  line-height: 2;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+  .navbar {
+
+    padding: 0 5%;
+
+  }
+
+  .logo {
+
+    font-size: 19px;
+
+  }
+
+  .nav-links {
+
+    gap: 10px;
+
+  }
+
+  .nav-links button {
+
+    font-size: 13px;
+
+  }
+
+  .home h1 {
+
+    font-size: 42px;
+
+  }
+
+  .home h2 {
+
+    font-size: 20px;
+
+  }
+
+  .song-grid {
+
+    grid-template-columns: 1fr;
+
+  }
+
+  .song-heading h1 {
+
+    font-size: 30px;
+
+  }
+
+  .lyrics-card {
+
+    padding: 25px 15px;
+
+  }
+
+  .lyrics-card h1 {
+
+    font-size: 25px;
+
+  }
+
+  .song-navigation {
+
+    flex-direction: column;
+
+  }
+
+}
