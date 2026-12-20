@@ -11,10 +11,12 @@ function Home({ setPage, totalSongs }) {
         </p>
 
         <h1>
-          Malayalam
+          St. George Jacobite Syrian Orthodox Church
           <br />
-          Christmas Carols
         </h1>
+        <h2>
+          Adichanalloor
+        </h2>
 
         <h2>
           മലയാളം ക്രിസ്മസ് കരോൾ ഗാനങ്ങൾ
@@ -22,6 +24,9 @@ function Home({ setPage, totalSongs }) {
 
         <p className="description">
 
+          18 - 22 ഡിസംബർ 2026
+          <br />
+          
           Celebrate the magic of Christmas
           through music, memories and togetherness.
 
